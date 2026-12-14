@@ -1,6 +1,6 @@
 # HATRIKE — World Cup 2026 Demo Marketplace
 
-> **Live demo:** Add your GitHub Pages URL here before submitting.
+> **Live demo:**  https://jafii-16.github.io/Hatrike/
 
 HATRIKE is a responsive football jersey marketplace demonstration built with vanilla JavaScript, HTML, and CSS. It showcases five national-team jerseys and includes interactive product browsing and a simulated shopping flow.
 
@@ -35,12 +35,6 @@ python -m http.server 8000
 
 Then open <http://localhost:8000> in your browser.
 
-## Deploy to GitHub Pages
-
-1. Push the project files to your public GitHub repository.
-2. Open **Settings → Pages** in the repository.
-3. Select **Deploy from a branch**, choose your main branch and the root folder, then save.
-4. Copy the published Pages URL into the Live demo link at the top of this README.
 
 ## Demo notice
 
