@@ -10,4 +10,3 @@ HOW TO RUN
 Keep index.html, style.css, script.js, and the assets folder together.
 Open index.html in your browser.
 
-The CSS and JavaScript have been moved out of the original HTML without changing their code or the website design/behaviour.
